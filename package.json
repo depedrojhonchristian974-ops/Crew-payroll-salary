@@ -1,0 +1,22 @@
+{
+  "name": "crew-payroll",
+  "version": "1.0.0",
+  "description": "Crew Payroll desktop app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.crewpayroll.app",
+    "productName": "Crew Payroll",
+    "files": ["main.js", "index.html", "style.css", "script.js", "icon.ico"],
+    "win": { "target": "nsis", "icon": "icon.ico" }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  }
+}
